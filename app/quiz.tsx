@@ -131,7 +131,10 @@ export default function Quiz() {
           }}
         >
           <label className="block font-medium">
-            Name
+            Name{" "}
+            <span aria-hidden className="text-ribbon">
+              *
+            </span>
             <input
               className={field}
               value={name}
@@ -144,7 +147,7 @@ export default function Quiz() {
             />
           </label>
           <fieldset>
-            <legend className="font-medium">Class (optional)</legend>
+            <legend className="font-medium">Class</legend>
             <div className="mt-2 flex flex-wrap gap-2">
               {classes.map((c) => (
                 <label
@@ -164,7 +167,10 @@ export default function Quiz() {
             </div>
           </fieldset>
           <label className="block font-medium">
-            Phone
+            Phone{" "}
+            <span aria-hidden className="text-ribbon">
+              *
+            </span>
             <input
               className={field}
               type="tel"
