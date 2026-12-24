@@ -3,7 +3,7 @@ export type Side = "a" | "b";
 // "a" is the left (order, detail) answer, "b" the right (whole picture, people) one.
 export const questions = [
   {
-    text: "When you learn something new",
+    text: "How do you learn something new",
     a: "Step by step, in order",
     b: "The whole picture first, details later",
   },
