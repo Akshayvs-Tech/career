@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ink: #2f2e52;
+  --color-violet: #64638e;
+  --color-desk: #e6e5f0;
+  --color-wash: #f4f3f9;
+  --color-ribbon: #ed2d24;
+  --font-sans: var(--font-lexend);
+}
+
+body {
+  background: var(--color-desk);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-violet);
+  outline-offset: 3px;
+}
+
+/* Headings take focus only so screen readers announce the new step. */
+[tabindex="-1"]:focus {
+  outline: none;
+}
+
+.ribbon {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 0.9rem), 0 100%);
+}
