@@ -8,12 +8,12 @@ const answers = (steps) =>
 test("result follows the number of step answers", () => {
   const names = [0, 3, 4, 6, 7, 10].map((n) => resultFor(answers(n)).name);
   assert.deepEqual(names, [
-    "Right-leaning",
-    "Right-leaning",
+    "Right-learning",
+    "Right-learning",
     "Balanced",
     "Balanced",
-    "Left-leaning",
-    "Left-leaning",
+    "Left-learning",
+    "Left-learning",
   ]);
 });
 

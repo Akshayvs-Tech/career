@@ -56,7 +56,7 @@ export const questions = [
 
 const results = {
   left: {
-    name: "Left-leaning",
+    name: "Left-learning",
     line: "You study best when the work has an order.",
     paras: [
       "You learn by breaking a chapter into steps and finishing them one at a time. Notes rewritten in order, worked examples, and a short plan before you start all work well for you.",
@@ -65,7 +65,7 @@ const results = {
     ],
   },
   right: {
-    name: "Right-leaning",
+    name: "Right-learning",
     line: "You study best when you can see the whole thing first.",
     paras: [
       "You learn by seeing how the pieces connect. Diagrams, colours, mind maps, explaining it to someone else, and turning it into a story work better for you than re-reading.",
