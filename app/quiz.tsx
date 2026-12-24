@@ -74,16 +74,11 @@ export default function Quiz() {
       <div className="relative grid bg-white md:grid-cols-2">
         <div className={`${page} md:bg-wash`}>
           <h1 className="text-4xl leading-tight font-semibold tracking-tight text-balance sm:text-5xl">
-            Mind Compass
+            Know your thinking style
           </h1>
-          <p className="mt-4 text-xl leading-snug">Know your thinking style</p>
-          <p className="mt-2 text-violet">10 questions, 2 minutes</p>
+          <p className="mt-4 text-violet">10 questions, 30 seconds</p>
         </div>
         <div className={`${page} space-y-5 leading-relaxed`}>
-          <p>
-            Here <strong>left</strong> means order, analysis and detail.{" "}
-            <strong>Right</strong> means the whole picture, ideas and people.
-          </p>
           <p>
             For each question pick the answer that sounds more like you. Do not
             think too long, the first one is usually right.
